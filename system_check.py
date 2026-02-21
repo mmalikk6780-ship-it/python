@@ -6,4 +6,4 @@ print("OS Name:", platform.system())
 print("OS Version:", platform.version())
 print("Processor:", platform.processor())
 print("Logged in User:", os.getlogin())
-print("GitHub connection successful!")ss
+print("GitHub connection successful!")
